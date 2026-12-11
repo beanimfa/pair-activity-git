@@ -1,2 +1,2 @@
 # pair-activity-git
-Rancudo, Bea Nimfa V. | Sabacan, Grace M.
+Rancudo, Bea Nimfa, V. | Sabacan, Grace, M.
